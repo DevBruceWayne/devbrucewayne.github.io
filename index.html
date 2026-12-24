@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bruce Wayne (@DevBruceWayne) — Applied AI & Open-Source Systems</title>
+  <meta name="description" content="Applied AI, Open-Source Systems & Indie Product Engineering by Bruce Wayne (@DevBruceWayne)." />
+  <style>
+    :root {
+      --bg: #09090b;
+      --card: #121216;
+      --border: #23232a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #e4e4e7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 64px 20px;
+    }
+    main {
+      width: 100%;
+      max-width: 720px;
+    }
+    .eyebrow {
+      font-family: "SF Mono", Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 44px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .lead {
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 60ch;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: #52525b; background: #18181d; }
+    .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .btn.primary:hover { background: #d4d4d8; }
+    h2 {
+      font-family: "SF Mono", Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+    }
+    .card {
+      display: block;
+      padding: 20px 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card:hover { border-color: #52525b; transform: translateY(-1px); }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .card-title { font-size: 17px; font-weight: 600; }
+    .tag {
+      font-family: "SF Mono", Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .card-desc { font-size: 14px; color: var(--muted); }
+    footer {
+      margin-top: 52px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      font-family: "SF Mono", Menlo, monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Applied AI · Open-Source Systems · Istanbul</div>
+    <h1>Bruce Wayne</h1>
+    <p class="lead">
+      Yapay zeka ajanlarını, açık kaynak araçları ve tek kişilik ürün geliştirme sistemlerini bizzat kurup test ediyor, sahadaki gerçek sonuçları açık olarak paylaşıyorum.
+    </p>
+    <div class="links">
+      <a class="btn primary" href="https://x.com/DevBruceWayne" target="_blank" rel="noopener">X (@DevBruceWayne)</a>
+      <a class="btn" href="https://github.com/DevBruceWayne" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <h2>Öne Çıkan Açık Kaynak Projeler</h2>
+    <div class="grid">
+      <a class="card" href="https://github.com/DevBruceWayne/brucewayne-marketing-brain" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="card-title">brucewayne-marketing-brain</span>
+          <span class="tag">Python · SQLite</span>
+        </div>
+        <p class="card-desc">X büyümesi, içerik performansı ve 2x Retina editöryal kart üretimi için sıfır bağımlılıklı Obsidian + SQLite 2. Beyin CLI'ı.</p>
+      </a>
+
+      <a class="card" href="https://github.com/DevBruceWayne/batcave" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="card-title">batcave</span>
+          <span class="tag">Python · FTS5</span>
+        </div>
+        <p class="card-desc">450 tokenlık özet brifing ve SQLite FTS5 ile ajan bağlam maliyetini düşüren yerel bellek sistemi.</p>
+      </a>
+
+      <a class="card" href="https://github.com/DevBruceWayne/brucewayne.github.io" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="card-title">brucewayne.github.io</span>
+          <span class="tag">AI Lab · Notes</span>
+        </div>
+        <p class="card-desc">Uygulamalı yapay zeka laboratuvar notları ve açık kaynak ders serisi.</p>
+      </a>
+    </div>
+
+    <footer>
+      <span>Build. Measure. Share.</span>
+      <span>@DevBruceWayne</span>
+    </footer>
+  </main>
+</body>
+</html>

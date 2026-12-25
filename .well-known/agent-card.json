@@ -1,0 +1,30 @@
+{
+  "name": "devbrucewayne.github.io",
+  "description": "devbrucewayne.github.io official website.",
+  "url": "https://devbrucewayne.github.io/",
+  "version": "1.0.0",
+  "documentationUrl": "https://devbrucewayne.github.io/llms.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "text/markdown"
+  ],
+  "skills": [
+    {
+      "id": "site-overview",
+      "name": "Site Overview",
+      "description": "Read concise overview and key pages from https://devbrucewayne.github.io/llms.txt",
+      "tags": [
+        "documentation",
+        "overview"
+      ]
+    }
+  ]
+}

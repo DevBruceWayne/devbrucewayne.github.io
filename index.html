@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Bruce Wayne (@DevBruceWayne) — Applied AI & Open-Source Systems</title>
   <meta name="description" content="Applied AI, Open-Source Systems & Indie Product Engineering by Bruce Wayne (@DevBruceWayne)." />
+  <meta property="og:title" content="Bruce Wayne (@DevBruceWayne) — Applied AI & Open-Source Systems" />
+  <meta property="og:description" content="Applied AI, Open-Source Systems & Indie Product Engineering by Bruce Wayne (@DevBruceWayne)." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/155912134?v=4" />
+  <meta property="og:url" content="https://devbrucewayne.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Bruce Wayne (@DevBruceWayne)" />
+  <meta name="twitter:description" content="Applied AI, Open-Source Systems & Indie Product Engineering." />
   <link rel="canonical" href="https://devbrucewayne.github.io/" />
   <script type="application/ld+json">
   {
@@ -122,6 +130,21 @@
       color: var(--muted);
     }
     .card-desc { font-size: 14px; color: var(--muted); }
+    .focus-list {
+      margin-top: 36px;
+      padding: 20px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .focus-list ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .focus-list li strong { color: var(--text); }
     footer {
       margin-top: 52px;
       padding-top: 20px;
@@ -148,6 +171,14 @@
 
     <h2>Öne Çıkan Açık Kaynak Projeler</h2>
     <div class="grid">
+      <a class="card" href="https://github.com/DevBruceWayne/geo-check" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="card-title">geo-check</span>
+          <span class="tag">Node.js · SEO &amp; GEO</span>
+        </div>
+        <p class="card-desc">Google SEO ve AI arama görünürlüğü (ChatGPT, Perplexity, Claude, Bing, Yandex, IndexNow) için sıfır bağımlılıklı denetim, otomatik düzeltme ve ajan skill CLI'ı.</p>
+      </a>
+
       <a class="card" href="https://github.com/DevBruceWayne/brucewayne-marketing-brain" target="_blank" rel="noopener">
         <div class="card-top">
           <span class="card-title">brucewayne-marketing-brain</span>
@@ -172,6 +203,15 @@
         <p class="card-desc">Uygulamalı yapay zeka laboratuvar notları ve açık kaynak ders serisi.</p>
       </a>
     </div>
+
+    <section class="focus-list">
+      <h2>Neler İnşa Ediyorum?</h2>
+      <ul>
+        <li><strong>SEO &amp; AI Arama Araçları:</strong> Sıfır bağımlılıklı denetim, <code>llms.txt</code> ve <code>agent-card.json</code> üretimi.</li>
+        <li><strong>Ajan Bellek Sistemleri:</strong> Yerel SQLite ve Obsidian tabanlı düşük maliyetli bağlam yönetimi.</li>
+        <li><strong>Açık Kaynak Saha Notları:</strong> Gerçek ürün geliştirme deneyimleri ve doğrulanmış GitHub projeleri.</li>
+      </ul>
+    </section>
 
     <footer>
       <span>Build. Measure. Share.</span>

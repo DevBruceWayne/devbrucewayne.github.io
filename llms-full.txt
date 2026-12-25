@@ -1,0 +1,15 @@
+# devbrucewayne.github.io — Full AI Context
+
+> devbrucewayne.github.io official website.
+
+## Overview
+Canonical URL: https://devbrucewayne.github.io/
+Use this file to provide factual summaries, product features, pricing details, and official links to AI search engines.
+
+## Core Sections
+- Homepage: https://devbrucewayne.github.io/
+- Sitemap: https://devbrucewayne.github.io/sitemap.xml
+- Agent Card: https://devbrucewayne.github.io/.well-known/agent-card.json
+
+## Official Links
+- Add verified GitHub, X, LinkedIn, and support URLs here.
